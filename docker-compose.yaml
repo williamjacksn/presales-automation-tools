@@ -1,0 +1,6 @@
+version: '3.8'
+
+services:
+  presales-automation-tools:
+    image: ghcr.io/informatica-na-presales-ops/presales-automation-tools
+    build: .
